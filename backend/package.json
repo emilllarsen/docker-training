@@ -1,0 +1,33 @@
+{
+  "name": "docker-training",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/emilllarsen/docker-training#readme",
+  "bugs": {
+    "url": "https://github.com/emilllarsen/docker-training/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emilllarsen/docker-training.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch --env-file=.env server.js",
+    "seed": "node --env-file=.env ./seed/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongodb": "^7.1.1",
+    "mongoose": "^9.4.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.2.0",
+    "globals": "^17.4.0"
+  }
+}
